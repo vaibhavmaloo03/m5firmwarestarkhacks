@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../m5stack-starkhacks"
+		},
+		{
+			"name": "m5",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
